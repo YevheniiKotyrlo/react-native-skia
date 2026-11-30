@@ -7,6 +7,7 @@ import {
   ClippedSubviewsTwice,
 } from "./ClippedSubviews";
 import { GraphitePendingFrames } from "./GraphitePendingFrames";
+import { AnimatedCanvas } from "./AnimatedCanvas";
 import { GraphiteView, GraphiteViewTransform } from "./GraphiteView";
 import { IsOnMainThread } from "./IsOnMainThread";
 import { OnLayout } from "./OnLayout";
@@ -28,6 +29,7 @@ const settling = (component: FC): Screen => ({
 });
 
 export const Screens: Readonly<Record<string, Screen>> = {
+  AnimatedCanvas: shown(AnimatedCanvas),
   ClippedSubviewsBack: settling(ClippedSubviewsBack),
   ClippedSubviewsSharedValueChanged: settling(
     ClippedSubviewsSharedValueChanged
